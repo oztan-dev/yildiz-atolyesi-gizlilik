@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+  color: #f4e8d1;
+  background: #19100a;
+  font: 100%/1.65 system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.frame {
+  width: min(100% - 2rem, 46rem);
+  margin-inline: auto;
+}
+
+header {
+  background: #24170f;
+  border-block-end: 1px solid #6c503a;
+  padding-block: 1rem;
+}
+
+.brand {
+  margin: 0 0 .6rem;
+  font: 700 1.35rem/1.2 Georgia, serif;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .5rem;
+}
+
+nav a {
+  padding: .6rem .7rem;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+}
+
+nav a[aria-current="page"] {
+  background: #174e53;
+  color: #fff5df;
+  border-color: #6eb0b4;
+}
+
+a {
+  color: #f7c261;
+  text-underline-offset: .22em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid #fff5df;
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: .5rem;
+  background: #19100a;
+  padding: .6rem 1rem;
+  transform: translateY(-150%);
+}
+
+.skip:focus {
+  transform: translateY(0);
+}
+
+main {
+  padding-block: clamp(1.5rem, 6vw, 3.5rem);
+}
+
+.scope {
+  margin-block: 0 .5rem;
+  color: #f7c261;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin-block: 0 1rem;
+  font-size: clamp(2rem, 7vw, 3.4rem);
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin-block: 0 .65rem;
+}
+
+p {
+  margin-block: 0 .9rem;
+}
+
+.intro {
+  font-size: 1.125rem;
+}
+
+section {
+  border-block-start: 1px solid #6c503a;
+  margin-block-start: 1.6rem;
+  padding-block-start: 1.3rem;
+}
+
+footer {
+  border-block-start: 1px solid #6c503a;
+  padding-block: 1rem 2rem;
+  color: #cfbfaa;
+}
